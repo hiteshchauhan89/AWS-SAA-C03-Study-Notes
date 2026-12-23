@@ -1,4 +1,4 @@
-# AWS Certified Solutions Architect Associate — Complete Study Guide
+# Technical Tantra – AWS SAA-C03 Study Guide
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 **A comprehensive, free, and open-source study guide for the AWS Certified Solutions Architect – Associate (SAA-C03) certification exam.**
 
-[🎯 Exam Simulator](https://chathurangavkd.github.io/AWS-Certified-Solutions-Architect-Associate-SAA-C03/simulator/) • [🌐 Interactive Study Site](https://chathurangavkd.github.io/AWS-Certified-Solutions-Architect-Associate-SAA-C03/) • [🚀 Ultra-Fast (3–4 hrs)](docs/study-guides/ULTRA-FAST-LEARNING-INDEX.md) • [⚡ Fast-Learn (11–14 hrs)](docs/reference/QUICK-START.md) • [📊 Visual Diagrams](docs/reference/DIAGRAMS-INDEX.md) • [📚 Get Started](#-quick-start)
+[🎯 Exam Simulator](https://hiteshchauhan89.github.io/AWS-SAA-C03-Study-Notes/simulator/) • [🌐 Interactive Study Site](https://hiteshchauhan89.github.io/AWS-SAA-C03-Study-Notes/) • [🚀 Ultra-Fast (3–4 hrs)](docs/study-guides/ULTRA-FAST-LEARNING-INDEX.md) • [⚡ Fast-Learn (11–14 hrs)](docs/reference/QUICK-START.md) • [📊 Visual Diagrams](docs/reference/DIAGRAMS-INDEX.md) • [📚 Get Started](#-quick-start)
 
 ---
 
@@ -18,7 +18,7 @@
 
 > Take a timed 65-question exam (130 min) or drill one topic. **298 practice questions**, per-topic scores, answer explanations, and a results history kept in your own browser (no sign-up, no tracking).
 >
-> **👉 [Open the Exam Simulator →](https://chathurangavkd.github.io/AWS-Certified-Solutions-Architect-Associate-SAA-C03/simulator/)**
+> **👉 [Open the Exam Simulator →](https://hiteshchauhan89.github.io/AWS-SAA-C03-Study-Notes/simulator/)**
 
 ---
 
@@ -26,7 +26,7 @@
 
 > Browse all 14 modules with search, learning path cards, exam domain breakdown and score tracker — all in one place.
 >
-> **👉 [Open Interactive Study Site →](https://chathurangavkd.github.io/AWS-Certified-Solutions-Architect-Associate-SAA-C03/)**
+> **👉 [Open Interactive Study Site →](https://hiteshchauhan89.github.io/AWS-SAA-C03-Study-Notes/)**
 >
 > `sidebar navigation` · `live search` · `learning path cards` · `exam domain breakdown` · `practice score tracker`
 
@@ -36,7 +36,7 @@
 
 > 14 topic playbooks, one per study area: short lessons, hands-on simulators (IAM policy evaluator, CIDR calculator, alarm M-of-N simulator, Savings Plan/Spot cost blender, DR strategy picker…), a 16-scenario "pick the service" game and a 12–20 question exam-style quiz with a keyword cheat sheet. Progress saves in your browser.
 >
-> **👉 [Open the Playbooks →](https://chathurangavkd.github.io/AWS-Certified-Solutions-Architect-Associate-SAA-C03/playbooks/)** · [source](playbooks/)
+> **👉 [Open the Playbooks →](https://hiteshchauhan89.github.io/AWS-SAA-C03-Study-Notes/playbooks/)** · [source](playbooks/)
 
 ---
 
@@ -186,7 +186,7 @@ A curated set of resources to support every stage of your preparation:
 
 | Resource | Est. Time | Description | Best For |
 |----------|-----------|-------------|----------|
-| [🌐 Interactive Study Site](https://chathurangavkd.github.io/AWS-Certified-Solutions-Architect-Associate-SAA-C03/) | — | Web UI with search, module cards, navigation & score tracker | All learners |
+| [🌐 Interactive Study Site](https://hiteshchauhan89.github.io/AWS-SAA-C03-Study-Notes/) | — | Web UI with search, module cards, navigation & score tracker | All learners |
 | [🎯 Exam Day Cheat Sheet](exam-reviews/quick-reference/ULTRA-QUICK-REFERENCE-CARD.md) | 30 min | 150+ edge cases, 15 critical rules, exam strategies | Final review / Exam day |
 | [🚀 Ultra-Fast Index](docs/study-guides/ULTRA-FAST-LEARNING-INDEX.md) | 3–4 hrs | Highly condensed bullet summaries | Last-minute cramming |
 | [⚡ Fast-Learn Guide](docs/study-guides/FAST-LEARN-GUIDE.md) | 11–14 hrs | Condensed essentials with decision trees | Quick preparation |
@@ -272,7 +272,7 @@ Based on all incorrect questions from Practice Tests 1–7, this set of **65 com
 ## 📁 Project Structure
 
 ```
-AWS-Certified-Solutions-Architect-Associate-SAA-C03/
+AWS-SAA-C03-Study-Notes/
 │
 ├── 📚 01-14 Study Modules/
 │   ├── ULTRA-FAST-LEARN.md    # 🚀 15-min bullet summaries
@@ -397,6 +397,8 @@ Thanks to everyone who has helped build this resource. See [CONTRIBUTORS.md](CON
 ## 📜 License
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for full details.
+
+Technical Tantra edition maintained by Hitesh Chauhan, adapted from the [original open-source study guide](https://github.com/ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03). Original copyright and contributor notices are retained.
 
 Under this license you are free to:
 - Use for personal study
